@@ -21,8 +21,7 @@ public class LazyString {
         this.hash = h;
     }
 
-    private LazyString(String source) {// конструктор для создания LazyString из строки
-    }
+   
 
     public LazyString shiftRight() {
         LazyString shifted = new LazyString();
@@ -62,4 +61,5 @@ public class LazyString {
         return this.equals(that);
     }
 }
+
 
